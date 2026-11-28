@@ -5,15 +5,15 @@ server:
 lavalink:
   plugins:
     - dependency: "dev.lavalink.youtube:youtube-plugin:1.13.5"
-      snapshot: true
+      snapshot: false
   server:
     password: "${LAVALINK_PASSWORD:youshallnotpass}"
     sources:
-      youtube: true
+      youtube: false
       bandcamp: true
       soundcloud: true
       http: true
-      local: true
+      local: false
     # Audio smoothness (only used when you self-host Lavalink with this file).
     # A bigger buffer rides out network jitter; lower Opus quality / resampling
     # costs less CPU, which is what usually causes stuttering on small servers.
